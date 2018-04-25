@@ -1,4 +1,4 @@
-Linking Documentation Pages. Some might be in feature branches. 
+<small>Linking Documentation Pages. Some might be in feature branches. </small>
 
 [Ethereum module readme](https://github.com/digitaldonkey/ethereum)
 
